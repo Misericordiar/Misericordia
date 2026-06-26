@@ -1,0 +1,2228 @@
+[
+    {
+        "same_goods_spec": {},
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/02/25/goods-img/1646933947420722044.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/02/25/goods-img/1646933947818935351.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/02/25/goods-img/1646933947608824719.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/02/25/goods-img/1646933947536142105.png"
+            }
+        ],
+        "goods_id": 1081548,
+        "goods_name": "Colorful Polygonal Shape Sunglasses",
+        "shop_price": "11.99",
+        "time_description": "Processing Time: Your item will be shipped out within 3 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Group:</strong> Adult <br />             <strong>Gender:</strong> For Women <br />             <strong>Style:</strong> Fashion <br />             <strong>Shape:</strong> Irregular <br />             <strong>Lens material:</strong> AC <br />             <strong>Frame material:</strong> PC <br />             <strong>Function:</strong> Decoration <br />             <strong>Lens height:</strong> 46mm <br />             <strong>Lens width:</strong> 52mm <br />             <strong>Temple Length:</strong> 150mm <br />             <strong>Nose:</strong> 20mm <br />             <strong>Frame Length:</strong> 147mm <br />             <strong>Weight:</strong> 0.1000kg <br />             <strong>Package:</strong> 1 x Sunglasses         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "ONE SIZE",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "30.7IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "26.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "31.5IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/04/22/goods-img/1713909698674409502.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/04/24/goods-img/1713909698712923804.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/04/22/goods-img/1713909698762015134.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/04/22/goods-img/1713909698385085498.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/04/22/goods-img/1713909698922220454.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/04/22/goods-img/1713909698265024088.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/04/22/goods-img/1713909698757960062.png"
+            }
+        ],
+        "goods_id": 1297958,
+        "goods_name": "Women's Ribbons Bow Tie Straps Shirred Smocked Back Solid Color A-line Mini Dress",
+        "shop_price": "21.49",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Fashion,Sexy <br />             <strong>Occasion:</strong> Daily,Date Night <br />             <strong>Silhouette:</strong> A-Line <br />             <strong>Collar-line:</strong> Straps <br />             <strong>Sleeves Length:</strong> Sleeveless <br />             <strong>Dresses Length:</strong> Mini <br />             <strong>Material:</strong> Polyester <br />             <strong>Material Stretch:</strong> No Stretch <br />             <strong>Thickness:</strong> Standard <br />             <strong>Pattern Type:</strong> Solid Color <br />             <strong>Decoration:</strong> Bowknot,Ribbons,Shirred,Smocked,Tie <br />             <strong>Season:</strong> Summer <br />             <strong>With Belt:</strong> No <br />             <strong>Weight:</strong> 0.1550kg <br />             <strong>Package:</strong> 1 x Dress         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>"
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "35.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "24.8IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "14.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "6.1IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "37.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "25.2IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "15.4IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "6.3IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "39.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "25.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "15.8IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "6.5IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "41.3IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "26.0IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "16.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "6.7IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/10/goods-img/1625166337383239155.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/10/goods-img/1625166337159542212.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/10/goods-img/1625166337562166780.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/10/goods-img/1625166337160562723.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/10/goods-img/1625166337746857798.png"
+            }
+        ],
+        "goods_id": 1046155,
+        "goods_name": "ZAFUL Sunflower Smile Print Short Sleeve T Shirt",
+        "shop_price": "16.49",
+        "time_description": "Processing Time: Your item will be shipped out within 3 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk2\">Basic tees are everything you need for your off-duty wardrobe. Featuring a sunflower pattern with a 'Smile' slogan in a regular fit. Style this tee with jean shorts and sneakers for a look we are loving. </div>\n<div class=\"xkclear\"></div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Casual <br />             <strong>Occasions:</strong> Daily <br />             <strong>Shirt Length:</strong> Regular <br />             <strong>Collar:</strong> Round Collar <br />             <strong>Sleeves Length:</strong> Short <br />             <strong>Fit Type:</strong> Regular <br />             <strong>Material:</strong> Cotton,Spandex <br />             <strong>Material Stretch:</strong> Slight Stretch <br />             <strong>Pattern Type:</strong> Letter,Sunflower <br />             <strong>Seasons:</strong> Fall,Spring,Summer <br />             <strong>Weight:</strong> 0.1660kg <br />             <strong>Package:</strong> 1 x T Shirt         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "14.0IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "13.9IN"
+                            },
+                            {
+                                "title": "Bust",
+                                "valueStr": "30.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "22.2IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "11.0IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "14.2IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "14.4IN"
+                            },
+                            {
+                                "title": "Bust",
+                                "valueStr": "32.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "22.6IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "11.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "14.4IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "14.8IN"
+                            },
+                            {
+                                "title": "Bust",
+                                "valueStr": "34.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "23.0IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "11.8IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "14.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "15.3IN"
+                            },
+                            {
+                                "title": "Bust",
+                                "valueStr": "36.2IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "23.4IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "12.2IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/01/28/goods-img/1643323061898613267.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/11/19/goods-img/1643323061863894436.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/11/19/goods-img/1643323061852383917.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/11/19/goods-img/1643323061976885350.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/11/19/goods-img/1643323061180173790.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/11/19/goods-img/1643323061970044235.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/11/19/goods-img/1643323061362256710.png"
+            }
+        ],
+        "goods_id": 1061967,
+        "goods_name": "ZAFUL Ribbed Ruched Cropped Lace Trim Tee",
+        "shop_price": "15.99",
+        "time_description": "Processing Time: Your item will be shipped out within 3 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk2\">A fresh take on a wardrobe classic, this long-sleeved tee is distinguished by front ruching, intricate lace trim at the collarline, and flattering lettuce edges. Pair this cropped style with high-rise jeans or cutoffs to complete your outfit. </div>\n<div class=\"xkclear\"></div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Cute <br />             <strong>Occasions:</strong> Daily <br />             <strong>Shirt Length:</strong> Crop Top <br />             <strong>Collar:</strong> V-Collar <br />             <strong>Sleeves Length:</strong> Long Sleeves <br />             <strong>Fit Type:</strong> Slim <br />             <strong>Material:</strong> Polyurethane,Rayon <br />             <strong>Material Stretch:</strong> High Stretch <br />             <strong>Pattern Type:</strong> Solid <br />             <strong>Decoration:</strong> Lace,Ruched <br />             <strong>Seasons:</strong> Fall,Spring <br />             <strong>Weight:</strong> 0.1980kg <br />             <strong>Package:</strong> 1 x Tee         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "41.7IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.5IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.1IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.8IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "44.1IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "29.3IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "10.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "46.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "30.9IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.7IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "11.0IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "48.8IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "31.7IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "20.5IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "11.6IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "2XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "51.2IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "32.5IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "21.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "12.2IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/06/11/goods-img/1718305120002213472.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/06/11/goods-img/1718305120062047796.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/06/11/goods-img/1718305120070685685.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/06/11/goods-img/1718305120665985103.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/06/11/goods-img/1718305120569735796.png"
+            }
+        ],
+        "goods_id": 1300171,
+        "goods_name": "Men's Plum Blossom Japanese Letter Graphic Printed Short Sleeves T-shirt",
+        "shop_price": "9.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Men <br />             <strong>Style:</strong> Casual <br />             <strong>Fit Type:</strong> Regular Fit <br />             <strong>Shirt Length:</strong> Regular <br />             <strong>Sleeves Length:</strong> Short Sleeves <br />             <strong>Collar:</strong> Crew Collar,Round Collar <br />             <strong>Material:</strong> Polyester <br />             <strong>Material Stretch:</strong> Slight Stretch <br />             <strong>Pattern Type:</strong> Floral,Graphic,Letter <br />             <strong>Season:</strong> Summer <br />             <strong>Weight:</strong> 0.1900kg <br />             <strong>Package:</strong> 1 x T-shirt         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "EU (36-37)",
+                    "data_tips_arr": {}
+                },
+                {
+                    "attr_value": "EU (38-39)",
+                    "data_tips_arr": {}
+                },
+                {
+                    "attr_value": "EU (40-41)",
+                    "data_tips_arr": {}
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/05/28/goods-img/1685325759103662634.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/05/28/goods-img/1685325759119447675.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/05/28/goods-img/1685325759720837787.png"
+            }
+        ],
+        "goods_id": 1260078,
+        "goods_name": "Cute Cartoon Rabbit Shape Soft-soled Indoor Antiskid Slippers for Women and Men",
+        "shop_price": "20.49",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Men,For Women <br />             <strong>Style:</strong> Cute <br />             <strong>Occasion:</strong> Daily,Home,Indoor <br />             <strong>Sandals Style:</strong> Slippers <br />             <strong>Heel Type:</strong> Flat Heel <br />             <strong>Strap Type:</strong> None <br />             <strong>Closure Type:</strong> Slip-On <br />             <strong>Pattern Type:</strong> Animal,Cartoon,Rabbit <br />             <strong>Heel Height:</strong> 4cm <br />             <strong>Upper Material:</strong> EVA <br />             <strong>Outsole Material:</strong> EVA <br />             <strong>Season:</strong> Fall,Spring,Summer,Winter <br />             <strong>Weight:</strong> 0.3000kg <br />             <strong>Package:</strong> 1 x Slippers(Pair)         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "13.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "13.9IN"
+                            },
+                            {
+                                "title": "Bust",
+                                "valueStr": "31.1IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "6.9IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "13.8IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "14.4IN"
+                            },
+                            {
+                                "title": "Bust",
+                                "valueStr": "33.1IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "7.1IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "14.0IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "14.8IN"
+                            },
+                            {
+                                "title": "Bust",
+                                "valueStr": "35.0IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "7.3IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/03/01/goods-img/1680480053713457084.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/03/01/goods-img/1680480053067995372.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/03/01/goods-img/1680480053962778594.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/03/01/goods-img/1680480053092084999.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/03/01/goods-img/1680480053538909430.png"
+            }
+        ],
+        "goods_id": 1241686,
+        "goods_name": "ZAFUL Cropped Textured V-notched Twisted Front Tee",
+        "shop_price": "15.49",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Fashion,Sexy <br />             <strong>Occasions:</strong> Daily,Date Night <br />             <strong>Shirt Length:</strong> Crop Top <br />             <strong>Collar:</strong> Notched Collar <br />             <strong>Sleeves Length:</strong> Short Sleeves <br />             <strong>Fit Type:</strong> Slim <br />             <strong>Material:</strong> Polyester,Polyurethane <br />             <strong>Material Stretch:</strong> Slight Stretch <br />             <strong>Pattern Type:</strong> Solid <br />             <strong>Decoration:</strong> Textured,Twist,V Notch <br />             <strong>Seasons:</strong> Spring,Summer <br />             <strong>Weight:</strong> 0.1350kg <br />             <strong>Package:</strong> 1 x Tee         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "42.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "26.8IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.3IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "44.1IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "27.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "46.1IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.3IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.6IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.7IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "48.0IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "29.1IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "20.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.9IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/05/22/goods-img/1716923360999530351.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/05/22/goods-img/1716923360741163618.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/05/22/goods-img/1716923360102757614.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/05/22/goods-img/1716923360376556712.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/05/22/goods-img/1716923360034738132.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/05/22/goods-img/1716923360632212349.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/05/22/goods-img/1716923360519311537.png"
+            }
+        ],
+        "goods_id": 1299491,
+        "goods_name": "Men's PARIS FRANCE Letter Graphic Printed Short Sleeves T-shirt",
+        "shop_price": "12.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Men <br />             <strong>Style:</strong> Casual,Fashion <br />             <strong>Fit Type:</strong> Regular Fit <br />             <strong>Shirt Length:</strong> Regular <br />             <strong>Sleeves Length:</strong> Short Sleeves <br />             <strong>Collar:</strong> Crew Collar,Round Collar <br />             <strong>Material:</strong> Cotton <br />             <strong>Material Stretch:</strong> Slight Stretch <br />             <strong>Pattern Type:</strong> Letter <br />             <strong>Season:</strong> Summer <br />             <strong>Weight:</strong> 0.1800kg <br />             <strong>Package:</strong> 1 x T-shirt         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {},
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/06/21/goods-img/1657161302117838933.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/06/21/goods-img/1657161302697889822.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/06/21/goods-img/1657161302253737941.png"
+            }
+        ],
+        "goods_id": 1136984,
+        "goods_name": "Asymmetric Frame Fashion Sunglasses",
+        "shop_price": "11.49",
+        "time_description": "Processing Time: Your item will be shipped out within 3 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Group:</strong> Adult <br />             <strong>Gender:</strong> For Unisex <br />             <strong>Style:</strong> Fashion <br />             <strong>Shape:</strong> Irregular <br />             <strong>Lens material:</strong> AC <br />             <strong>Frame material:</strong> PC <br />             <strong>Function:</strong> Decoration <br />             <strong>Lens height:</strong> 48mm <br />             <strong>Lens width:</strong> 52mm <br />             <strong>Temple Length:</strong> 135mm <br />             <strong>Nose:</strong> 17mm <br />             <strong>Frame Length:</strong> 145mm <br />             <strong>Weight:</strong> 0.1000kg <br />             <strong>Package:</strong> 1 x Sunglasses         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "31.1IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "25.6IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "15.7IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "13.7IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "5.5IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "11.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "33.1IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "27.6IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "15.9IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "14.2IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "5.7IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "11.8IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "35.0IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "29.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "16.1IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "14.6IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "5.9IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "12.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "37.0IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "31.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "16.3IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "15.1IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "6.1IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "12.6IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/01/03/goods-img/1672792548848599295.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/01/03/goods-img/1672792548087221299.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/01/03/goods-img/1672792548385272236.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/01/03/goods-img/1672792548622683668.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/01/03/goods-img/1672792548801083904.png"
+            }
+        ],
+        "goods_id": 1035204,
+        "goods_name": "ZAFUL Tie Dye Topstitching Crop T Shirt",
+        "shop_price": "13.99",
+        "time_description": "Processing Time: Your item will be shipped out within 3 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk2\">Amp up your off-duty collection with this tee. Featuring a distressed tie-dye pattern with chic overlocking detail and a flattering cropped length, team this with jean shorts and fresh kicks for a look we're obsessing over. </div>\n<div class=\"xkclear\"></div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Fashion <br />             <strong>Occasions:</strong> Daily <br />             <strong>Shirt Length:</strong> Crop Top <br />             <strong>Collar:</strong> Round Collar <br />             <strong>Sleeves Length:</strong> Short <br />             <strong>Fit Type:</strong> Slim <br />             <strong>Material:</strong> Cotton,Polyurethane <br />             <strong>Material Stretch:</strong> High Stretch <br />             <strong>Pattern Type:</strong> Tie Dye <br />             <strong>Decoration:</strong> Topstitching <br />             <strong>Seasons:</strong> Fall,Spring,Summer <br />             <strong>Weight:</strong> 0.0800kg <br />             <strong>Package:</strong> 1 x T Shirt         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "29.9IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "15.0IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "13.4IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "23.6IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "31.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "15.4IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "13.8IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.0IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "33.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "15.7IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "14.4IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "35.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "16.1IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "15.0IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.8IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/14/goods-img/1728514782393942466.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/14/goods-img/1728514782769166794.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/14/goods-img/1728514782874836642.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/14/goods-img/1728514782264754330.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/14/goods-img/1728514782167528780.png"
+            }
+        ],
+        "goods_id": 1304148,
+        "goods_name": "Women's Casual Letter Bowknot Graphic Print Crew Neck Crop Baby Long Sleeves T-shirt",
+        "shop_price": "13.49",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Casual <br />             <strong>Occasions:</strong> Daily <br />             <strong>Collar:</strong> Crew Collar <br />             <strong>Sleeves Length:</strong> Long Sleeves <br />             <strong>Fit Type:</strong> Slim <br />             <strong>Material:</strong> Polyester,Spandex <br />             <strong>Material Stretch:</strong> High Stretch <br />             <strong>Pattern Type:</strong> Bowknot,Graphic,Letter <br />             <strong>Seasons:</strong> Fall,Spring <br />             <strong>Weight:</strong> 0.1250kg <br />             <strong>Package:</strong> 1 x T-shirt         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "26.4IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "17.5IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "37.4IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.4IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "13.7IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "26.8IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.1IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "39.4IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.8IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "14.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "27.2IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.7IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "41.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.2IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "14.6IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "27.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.3IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "43.7IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.6IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "15.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XXL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "28.0IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.9IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "46.1IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "26.0IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "15.8IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/16/goods-img/1694389768239638501.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/16/goods-img/1694389768046731451.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/10/goods-img/1694389768140188814.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/10/goods-img/1694389768905889577.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/10/goods-img/1694389768622295108.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/16/goods-img/1694389768700114593.png"
+            }
+        ],
+        "goods_id": 1281599,
+        "goods_name": "ZAFUL Men's Daily Heathered Jacquard Textured Crochet Knit Letter Patched Design Drawstring Slim Hoodie",
+        "shop_price": "23.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Men <br />             <strong>Clothes Type:</strong> Hoodies <br />             <strong>Style:</strong> Fashion <br />             <strong>Occasions:</strong> Daily <br />             <strong>Fit Type:</strong> Regular Fit <br />             <strong>Collar:</strong> Hooded <br />             <strong>Length:</strong> Regular <br />             <strong>Sleeves Length:</strong> Long Sleeves <br />             <strong>Pattern Type:</strong> Others <br />             <strong>Decoration:</strong> Jacquard,Textured <br />             <strong>Material:</strong> Cotton,Polyester <br />             <strong>Material Stretch:</strong> High Stretch <br />             <strong>Season:</strong> Fall,Spring,Winter <br />             <strong>Weight:</strong> 0.3400kg <br />             <strong>Package:</strong> 1 x Hoodie         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "44.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "26.4IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.1IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.6IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "46.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "27.2IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.7IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "48.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.0IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.8IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "50.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.7IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "26.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XXL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "52.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "29.5IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "20.5IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "27.0IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/12/06/goods-img/1721153062299796519.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/12/06/goods-img/1721153062236456377.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/12/06/goods-img/1721153062575377997.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/12/06/goods-img/1721153062849326547.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/12/06/goods-img/1721153062215361355.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/12/06/goods-img/1721153062355530140.png"
+            }
+        ],
+        "goods_id": 1301463,
+        "goods_name": "Letter Rose Pattern Sweatshirt",
+        "shop_price": "22.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Men <br />             <strong>Clothes Type:</strong> Sweatshirts <br />             <strong>Style:</strong> Casual <br />             <strong>Occasions:</strong> Daily <br />             <strong>Fit Type:</strong> Loose <br />             <strong>Collar:</strong> Crew Collar <br />             <strong>Length:</strong> Regular <br />             <strong>Sleeves Length:</strong> Long Sleeves <br />             <strong>Pattern Type:</strong> Letter,Rose <br />             <strong>Material:</strong> Cotton <br />             <strong>Material Stretch:</strong> No Stretch <br />             <strong>Season:</strong> Fall,Spring <br />             <strong>Weight:</strong> 0.3400kg <br />             <strong>Package:</strong> 1 x Sweatshirt         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "42.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "26.8IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.3IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "44.1IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "27.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "46.1IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.3IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.6IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.7IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "48.0IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "29.1IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "20.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "9.9IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/02/24/goods-img/1677207068933916627.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/02/24/goods-img/1677207068006995146.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/04/28/goods-img/1677207068322545183.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/06/13/goods-img/1677207068244340880.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2022/04/28/goods-img/1677207068119221690.png"
+            }
+        ],
+        "goods_id": 1095167,
+        "goods_name": "Men's Cartoon Smile Face Printed Basic Short Sleeve Crew Neck 100% Cotton Summer T-shirt",
+        "shop_price": "12.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Casual,Funny,Basic,Minimalist <br />             <strong>Fit Type:</strong> Regular Fit <br />             <strong>Shirt Length:</strong> Regular <br />             <strong>Sleeves Length:</strong> Short Sleeves <br />             <strong>Collar:</strong> Round Collar <br />             <strong>Material:</strong> Cotton <br />             <strong>Material Stretch:</strong> Slight Stretch <br />             <strong>Pattern Type:</strong> Cartoon,Smile <br />             <strong>Season:</strong> Summer <br />             <strong>Weight:</strong> 0.1900kg <br />             <strong>Package:</strong> 1 x T-shirt         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "44.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "27.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "20.1IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.8IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "46.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.3IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "20.7IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "48.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "29.1IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "21.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.6IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "50.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "29.9IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "21.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "26.0IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "2XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "52.4IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "30.7IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "22.4IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "26.4IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/11/04/goods-img/1731263973094101527.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/11/04/goods-img/1731263973822996209.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/11/04/goods-img/1731263973967288880.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/11/04/goods-img/1731263973602432863.JPG"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/11/04/goods-img/1731263973593671117.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/11/04/goods-img/1731263973010777953.png"
+            }
+        ],
+        "goods_id": 1306456,
+        "goods_name": "Men's Cartoon Box Head Boy Pattern Fuzzy Fleece-lined Kangaroo Pocket Design Pullover Hoodie",
+        "shop_price": "26.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Men <br />             <strong>Clothes Type:</strong> Hoodies <br />             <strong>Style:</strong> Casual <br />             <strong>Occasions:</strong> Daily <br />             <strong>Fit Type:</strong> Regular Fit <br />             <strong>Collar:</strong> Hooded <br />             <strong>Length:</strong> Regular <br />             <strong>Sleeves Length:</strong> Long Sleeves <br />             <strong>Pattern Type:</strong> Cartoon,Figure <br />             <strong>Decoration:</strong> Pocket <br />             <strong>Material:</strong> Polyester <br />             <strong>Material Stretch:</strong> Slight Stretch <br />             <strong>Season:</strong> Fall,Winter <br />             <strong>Weight:</strong> 0.4950kg <br />             <strong>Package:</strong> 1 x Hoodie         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {},
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/05/09/goods-img/1683678276959627834.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/05/09/goods-img/1683678276678133068.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/05/09/goods-img/1683678276479758967.png"
+            }
+        ],
+        "goods_id": 1254119,
+        "goods_name": "Strappy Knot Clutches Tote Bag",
+        "shop_price": "28.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Women <br />             <strong>Type:</strong> Tote Bag <br />             <strong>Style:</strong> Fashion <br />             <strong>Occasion:</strong> Daily <br />             <strong>Closure Type:</strong> Zipper <br />             <strong>Strap Type:</strong> Non-adjustable Shoulder Strap <br />             <strong>Pattern Type:</strong> Solid <br />             <strong>Material:</strong> PU <br />             <strong>Product Size(L x W x H):</strong> 30.00 x 6.00 x 17.00 cm / 11.81 x 2.36 x 6.69 inches <br />             <strong>Weight:</strong> 0.9360kg <br />             <strong>Package:</strong> 1 x Bag         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "26.2IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "17.9IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "39.0IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.4IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "13.7IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "26.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "18.5IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "40.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.8IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "14.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "27.0IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.1IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "42.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.2IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "14.6IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "27.4IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "19.7IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "45.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.6IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "15.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XXL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "27.8IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "20.3IN"
+                            },
+                            {
+                                "title": "Chest",
+                                "valueStr": "47.6IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "26.0IN"
+                            },
+                            {
+                                "title": "Sleeve Width",
+                                "valueStr": "15.8IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/15/goods-img/1696617673197795667.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/15/goods-img/1696617673937253380.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/15/goods-img/1696617673121957643.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/15/goods-img/1696617673109989106.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/15/goods-img/1696617673191381818.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2023/08/15/goods-img/1696617673316042985.png"
+            }
+        ],
+        "goods_id": 1285549,
+        "goods_name": "ZAFUL Men's Daily Casual Letter Patched Design Textured Drawstring Pullover Hoodie",
+        "shop_price": "22.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Men <br />             <strong>Clothes Type:</strong> Hoodies <br />             <strong>Style:</strong> Casual,Fashion <br />             <strong>Occasions:</strong> Daily <br />             <strong>Fit Type:</strong> Regular Fit <br />             <strong>Collar:</strong> Hooded <br />             <strong>Length:</strong> Regular <br />             <strong>Sleeves Length:</strong> Long Sleeves <br />             <strong>Pattern Type:</strong> Solid Color <br />             <strong>Decoration:</strong> Patch Designs <br />             <strong>Material:</strong> Cotton,Polyester <br />             <strong>Material Stretch:</strong> Slight Stretch <br />             <strong>Season:</strong> Fall,Spring,Winter <br />             <strong>Thickness:</strong> Standard <br />             <strong>Weight:</strong> 0.3550kg <br />             <strong>Package:</strong> 1 x Hoodie         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "32.3IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "23.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "32.7IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "25.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "33.1IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "27.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Length",
+                                "valueStr": "33.5IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "29.1IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/24/goods-img/1626810633773655199.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/24/goods-img/1626810633948456269.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/24/goods-img/1626810633718700893.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/24/goods-img/1626810633653121658.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/24/goods-img/1626810633978000840.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/24/goods-img/1626810633354351642.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/05/24/goods-img/1626810633473550997.png"
+            }
+        ],
+        "goods_id": 1046834,
+        "goods_name": "ZAFUL Mesh Overlay Cutout Drawstring Ruched Dress",
+        "shop_price": "8.99",
+        "time_description": "Processing Time: Your item will be shipped out within 3 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk2\">Get heads turning for all the right reasons with this slinky dress. Featuring a flirty mesh overlay, a peekaboo design with a charming drawstring keyhole, and contrast straps, we're in love. Add matching tone ankle boots and a small bag to complete the look. </div>\n<div class=\"xkclear\"></div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Sexy <br />             <strong>Occasion:</strong> Club,Going Out,Night Out <br />             <strong>Silhouette:</strong> Bodycon <br />             <strong>Collar-line:</strong> Spaghetti Strap <br />             <strong>Sleeves Length:</strong> Sleeveless <br />             <strong>Dresses Length:</strong> Mini <br />             <strong>Material:</strong> Polyester,Polyurethane <br />             <strong>Material Stretch:</strong> High Stretch <br />             <strong>Pattern Type:</strong> Colorblock <br />             <strong>Decoration:</strong> Backless,Cut Out,Mesh,Ruched <br />             <strong>Season:</strong> Fall,Spring,Summer <br />             <strong>With Belt:</strong> No <br />             <strong>Weight:</strong> 0.2470kg <br />             <strong>Package:</strong> 1 x Dress         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>"
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "45.3IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.0IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "20.7IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.0IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "47.2IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.3IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "21.3IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "49.2IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "28.7IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "21.9IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "24.8IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "51.2IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "29.1IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "22.4IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.2IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "XXL",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Chest",
+                                "valueStr": "53.1IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "29.5IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "23.0IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "25.6IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/18/goods-img/1728328493071512326.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/18/goods-img/1728328493853074467.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/18/goods-img/1728328493388336341.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/18/goods-img/1728328493620218032.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/18/goods-img/1728328493265903111.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/18/goods-img/1728328493125850387.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2024/09/18/goods-img/1728328493938830442.png"
+            }
+        ],
+        "goods_id": 1304021,
+        "goods_name": "Men's Ethnic Aztec Print Thermal Fluffy Fleece Half Zip Stand Collar Pullover Sweatshirt",
+        "shop_price": "26.99",
+        "time_description": "Processing Time: Your item will be shipped out within 5-10 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Gender:</strong> For Men <br />             <strong>Clothes Type:</strong> Sweatshirts <br />             <strong>Style:</strong> Casual,Ethnic <br />             <strong>Occasions:</strong> Daily <br />             <strong>Fit Type:</strong> Regular Fit <br />             <strong>Collar:</strong> Stand Collar <br />             <strong>Length:</strong> Regular <br />             <strong>Sleeves Length:</strong> Long Sleeves <br />             <strong>Pattern Type:</strong> Ethnic Print <br />             <strong>Decoration:</strong> 1/2 Zip <br />             <strong>Material:</strong> Polyester <br />             <strong>Material Stretch:</strong> Slight Stretch <br />             <strong>Season:</strong> Fall,Winter <br />             <strong>Weight:</strong> 0.4400kg <br />             <strong>Package:</strong> 1 x Sweatshirt         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>",
+        "buyer_protection_items": [
+            "Safe payments",
+            "14 Day Returns Warranty"
+        ]
+    },
+    {
+        "same_goods_spec": {
+            "size": [
+                {
+                    "attr_value": "S",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "28.3IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "23.6IN"
+                            },
+                            {
+                                "title": "Hips",
+                                "valueStr": "29.5IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "33.1IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "12.8IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "22.0IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "M",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "29.9IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "25.2IN"
+                            },
+                            {
+                                "title": "Hips",
+                                "valueStr": "31.1IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "33.9IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "13.2IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "22.4IN"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "attr_value": "L",
+                    "data_tips_arr": {
+                        "str_arr": [
+                            {
+                                "title": "Bust",
+                                "valueStr": "31.5IN"
+                            },
+                            {
+                                "title": "Waist",
+                                "valueStr": "26.8IN"
+                            },
+                            {
+                                "title": "Hips",
+                                "valueStr": "32.7IN"
+                            },
+                            {
+                                "title": "Length",
+                                "valueStr": "34.6IN"
+                            },
+                            {
+                                "title": "Shoulder Width",
+                                "valueStr": "13.6IN"
+                            },
+                            {
+                                "title": "Sleeve Length",
+                                "valueStr": "22.8IN"
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "pictures": [
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/06/11/goods-img/1671837332863594562.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/07/23/goods-img/1671837332443278037.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/06/11/goods-img/1671837332153710697.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/06/11/goods-img/1671837332777670298.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/06/11/goods-img/1671837332509410414.jpg"
+            },
+            {
+                "img_url": "https://gloimg.zafcdn.com/zaful/pdm-product-pic/Clothing/2021/06/11/goods-img/1671837332118134340.png"
+            }
+        ],
+        "goods_id": 1048640,
+        "goods_name": "Cut Out Twisted Tie Jersey Slinky Dress",
+        "shop_price": "11.99",
+        "time_description": "Processing Time: Your item will be shipped out within 3 business days.",
+        "goods_desc_data": "<div class=\"xxkkk\">\n<div>  </div><div class=\"xxkkk2\">Crafting from a high stretchy jersey fabric, this figure-hugging dress features a large cutout waist that gives a two-piece illusion, and an alluring plunging collarline. Finish the look with a pair of lace-up heels and some statement accessories. </div>\n<div class=\"xkclear\"></div><div class=\"xxkkk\">\n    <div class=\"xxkkk20\">\n            <strong>Style:</strong> Sexy <br />             <strong>Occasion:</strong> Cocktail & Party,Going Out,Night Out <br />             <strong>Silhouette:</strong> Bodycon <br />             <strong>Collar-line:</strong> Plunging Collar <br />             <strong>Sleeves Length:</strong> Long Sleeves <br />             <strong>Dresses Length:</strong> Mini <br />             <strong>Material:</strong> Polyester,Polyurethane <br />             <strong>Material Stretch:</strong> High Stretch <br />             <strong>Pattern Type:</strong> Solid <br />             <strong>Decoration:</strong> Cut Out,Tie,Twist <br />             <strong>Season:</strong> Fall,Spring <br />             <strong>With Belt:</strong> No <br />             <strong>Weight:</strong> 0.3250kg <br />             <strong>Package:</strong> 1 x Dress         \n    </div>\n    \n</div>\n<div class=\"xkclear\"></div>\n\n\n\n\n\n\n</div>"
+    }
+]
